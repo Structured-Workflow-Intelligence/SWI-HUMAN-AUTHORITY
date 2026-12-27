@@ -2,7 +2,7 @@
 
 import unittest
 
-from swi_component import (
+from swi_human_authority import (
     AUTHORITY,
     PRODUCTION_AUTHORIZED,
     component_profile,
